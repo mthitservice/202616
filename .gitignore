@@ -1,0 +1,10 @@
+# Lab-Ordner ausblenden - Trainer veröffentlicht diese nach und nach
+labs/tag1/
+labs/tag2/
+labs/tag3/
+labs/tag4/
+labs/tag5/
+
+# Trainer-interne Dateien - nicht veröffentlichen
+copilot_aufgabenstellung.md
+trainer_setup.md
